@@ -1,0 +1,31 @@
+import java.util.Scanner;
+
+public class SimpleCopilot {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        String input;
+
+        System.out.println("Hello! I’m your simple Copilot.");
+        System.out.println("Ask me something (type 'exit' to quit).");
+
+        while (true) {
+            System.out.print("You: ");
+            input = scanner.nextLine().toLowerCase();
+
+            if (input.equals("exit")) {
+                System.out.println("Copilot: Goodbye! Have a great day!");
+                break;
+            } else if (input.contains("hello")) {
+                System.out.println("Copilot: Hi there! How can I help?");
+            } else if (input.contains("time")) {
+                System.out.println("Copilot: Sorry, I don’t know the exact time yet, but you can check your system clock!");
+            } else if (input.contains("joke")) {
+                System.out.println("Copilot: Why don’t programmers like nature? Too many bugs!");
+            } else {
+                System.out.println("Copilot: I’m still learning. Can you ask me something else?");
+            }
+        }
+
+        scanner.close();
+    }
+}
